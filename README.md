@@ -5,13 +5,17 @@ Four models are compared (Naive Bayes, Decision Tree, k-NN, Logistic Regression)
 
 **Dataset:** Breast Cancer Wisconsin (Diagnostic), UCI, loaded via `sklearn.datasets.load_breast_cancer` (569 records; 10 "mean" features used).
 
-## Run
+## Setup and Run (Windows / Linux / macOS)
+Requires Python 3.10+ and Git.
 ```bash
-pip install -r requirements.txt
-python train.py        # trains, evaluates, saves model.joblib + plots + metrics.json
-python predict.py      # command-line demo with 2 inputs
-streamlit run app.py   # web UI demo
+git clone https://github.com/<username>/<repo-name>.git
+cd <repo-name>
+python -m pip install -r requirements.txt
+python train.py                 # trains, evaluates, saves model.joblib + plots + metrics.json
+python predict.py               # command-line demo with 2 inputs
+python -m streamlit run app.py  # web UI demo
 ```
+The trained model (`model.joblib`) is already included, so `predict.py` and `app.py` also work without running `train.py`.
 
 ## Files
 | File | Purpose |
