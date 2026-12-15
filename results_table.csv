@@ -1,0 +1,5 @@
+,cv_accuracy_mean,train_accuracy,test_accuracy,precision_malignant,recall_malignant,f1_malignant
+Naive Bayes,0.9121,0.9143,0.9211,0.8837,0.9048,0.8941
+Decision Tree,0.9275,0.978,0.9298,0.8864,0.9286,0.907
+k-NN (k=5),0.9363,0.9538,0.8947,0.8261,0.9048,0.8636
+Logistic Regression,0.9407,0.9538,0.8947,0.8125,0.9286,0.8667

@@ -1,0 +1,40 @@
+{
+  "selected_model": "Logistic Regression",
+  "results": {
+    "Naive Bayes": {
+      "cv_accuracy_mean": 0.9121,
+      "train_accuracy": 0.9143,
+      "test_accuracy": 0.9211,
+      "precision_malignant": 0.8837,
+      "recall_malignant": 0.9048,
+      "f1_malignant": 0.8941
+    },
+    "Decision Tree": {
+      "cv_accuracy_mean": 0.9275,
+      "train_accuracy": 0.978,
+      "test_accuracy": 0.9298,
+      "precision_malignant": 0.8864,
+      "recall_malignant": 0.9286,
+      "f1_malignant": 0.907
+    },
+    "k-NN (k=5)": {
+      "cv_accuracy_mean": 0.9363,
+      "train_accuracy": 0.9538,
+      "test_accuracy": 0.8947,
+      "precision_malignant": 0.8261,
+      "recall_malignant": 0.9048,
+      "f1_malignant": 0.8636
+    },
+    "Logistic Regression": {
+      "cv_accuracy_mean": 0.9407,
+      "train_accuracy": 0.9538,
+      "test_accuracy": 0.8947,
+      "precision_malignant": 0.8125,
+      "recall_malignant": 0.9286,
+      "f1_malignant": 0.8667
+    }
+  },
+  "n_records": 569,
+  "n_train": 455,
+  "n_test": 114
+}
